@@ -1,6 +1,6 @@
-# I'm kovac2zero — nice to meet you 👋
+# I'm Tegar Varga — nice to meet you 👋
 
-Minimal dependencies, clear logs, and small commits — keeping it simple. Based in Pekanbaru.
+Minimal dependencies, clear logs, and small commits — keeping it simple. Based in Pekanbaru, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Minimal dependencies, clear logs, and small commits — keeping it simple. Based
         <li>🤔 Thinking about small open-source CLI tools</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Scala-8b5cf6?style=for-the-badge&logo=scala&logoColor=white" alt="Scala" />
-        <img src="https://img.shields.io/badge/Akka-8b5cf6?style=for-the-badge&logoColor=white" alt="Akka" />
-        <img src="https://img.shields.io/badge/Play-8b5cf6?style=for-the-badge&logoColor=white" alt="Play" />
-        <img src="https://img.shields.io/badge/sbt-8b5cf6?style=for-the-badge&logoColor=white" alt="sbt" />
+        <img src="https://img.shields.io/badge/Scala-65dad0?style=for-the-badge&logo=scala&logoColor=white" alt="Scala" />
+        <img src="https://img.shields.io/badge/Akka-65dad0?style=for-the-badge&logoColor=white" alt="Akka" />
+        <img src="https://img.shields.io/badge/Play-65dad0?style=for-the-badge&logoColor=white" alt="Play" />
+        <img src="https://img.shields.io/badge/sbt-65dad0?style=for-the-badge&logoColor=white" alt="sbt" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Minimal dependencies, clear logs, and small commits — keeping it simple. Based
 
 **Currently**
 
-- ⚙️ tuning cron jobs and queues
-- 📝 turning tickets into changelogs
-- 🌊 keeping the logs quiet
+- 🍜 hunting for the best noodles nearby
+- ☕ brewing a fresh cup before the next commit
+- 📱 testing a layout on an older phone
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/kovac2zero?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/kovac2zero"><img src="https://img.shields.io/badge/GitHub-@kovac2zero-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/kovac2zero"><img src="https://img.shields.io/badge/GitHub-@kovac2zero-65dad0?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Drop a star if any of my repos helps you.</sub>
+<sub>Thanks for visiting — always happy to pair on something concrete.</sub>
